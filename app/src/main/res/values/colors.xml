@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="blackwhite">#F5F5F5</color>
+    <color name="yashil">#4CAF50</color>
+    <color name="qizil">#F44336</color>
+    <color name="green">#4CAF50</color>
+    <color name="red">#F44336</color>
+    <color name="light_green">#C8E6C9</color>
+    <color name="dark_green">#388E3C</color>
+    <color name="korinmas">#3FFFFFFF</color>
+    <color name="sariq">#FF9800</color>
+    <color name="red_standard">#FF0000</color>
+    <color name="red_dark">#8B0000</color>
+    <color name="red_firebrick">#B22222</color>
+    <color name="red_crimson">#DC143C</color>
+    <color name="red_indian">#CD5C5C</color>
+    <color name="red_light_coral">#F08080</color>
+    <color name="red_salmon">#FA8072</color>
+    <color name="red_tomato">#FF6347</color>
+    <color name="red_orange_red">#FF4500</color>
+    <color name="red_deep_pink">#FF1493</color>
+    <color name="gray">#808080</color> <!-- Oddiy gray -->
+    <color name="light_gray">#D3D3D3</color> <!-- Yengil gray -->
+    <color name="blue">#2196F3</color>
+</resources>
